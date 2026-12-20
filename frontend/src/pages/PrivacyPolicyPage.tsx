@@ -2,7 +2,7 @@
 import { Mail, Globe } from 'lucide-react';
 
 export default function PrivacyPolicyPage() {
-  const lastUpdated = "November 30, 2025"; 
+  const lastUpdated = "December 20, 2026"; 
   const websiteName = "MouseDays";
   const contactEmail = "contact.mousedays@gmail.com"; 
   const websiteUrl = "https://mousedays.net"; 
@@ -106,7 +106,12 @@ export default function PrivacyPolicyPage() {
                 <span>Respond to your inquiries and provide customer support</span>
               </li>
             </ul>
-            <div className="bg-green-50 border-l-4 border-green-500 rounded-r-xl p-4">
+            <p className="text-gray-700 leading-relaxed mt-3">
+              When you subscribe to MouseDays emails, we use your email address to send newsletters, Disney World 
+              planning tips, crowd calendar updates, website announcements, and other relevant promotional content. 
+              You may unsubscribe at any time using the unsubscribe link included in our emails.
+            </p>
+            <div className="bg-green-50 border-l-4 border-green-500 rounded-r-xl p-4 leading-relaxed mt-3">
               <p className="text-gray-800 font-semibold">
                 We do not sell, rent, or trade your personal data with third parties.
               </p>
@@ -146,6 +151,11 @@ export default function PrivacyPolicyPage() {
               outlined above or as required by law. Child age data is used only during recommendation
               processing and is not stored permanently after results are generated.
             </p>
+            <p className="text-gray-700 leading-relaxed mt-3">
+              Email addresses are retained for as long as you remain subscribed to MouseDays communications. 
+              If you unsubscribe, we will stop sending marketing emails and retain only the information necessary 
+              to maintain your unsubscribe preferences, comply with legal obligations, and prevent future unwanted communications.
+            </p>
           </section>
 
           {/* Section 6 */}
@@ -158,7 +168,7 @@ export default function PrivacyPolicyPage() {
             </p>
             <div className="bg-gray-50 rounded-xl p-6">
               <p className="text-gray-700 mb-2">
-                <strong>Brevo (Sendinblue):</strong> Our email and marketing automation provider for
+                <strong>Brevo (Sendinblue) Email Marketing Provider:</strong> Our email and marketing automation provider for
                 secure email delivery and contact management. View their{' '}
                 <a href="https://www.brevo.com/legal/privacypolicy/"
                   target="_blank"
@@ -166,6 +176,10 @@ export default function PrivacyPolicyPage() {
                   className="text-purple-600 hover:underline">
                   Privacy Policy
                 </a>.
+                We use Brevo to manage our email subscriber list, store contact information, and deliver newsletters and marketing 
+                communications. When you subscribe, your email address and associated subscription information are shared with 
+                Brevo for these purposes. Brevo processes this information on our behalf in accordance with its privacy and data 
+                protection practices.
               </p>
             </div>
             <p className="text-gray-700 leading-relaxed mt-4">
