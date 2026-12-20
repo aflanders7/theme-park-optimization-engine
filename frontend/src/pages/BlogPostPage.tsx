@@ -4,6 +4,7 @@ import MarkdownRenderer from '../components/MarkdownRenderer';
 import SEO from '../components/SEO';
 import { formatPostDate, getBlogPost } from '../lib/blog';
 import { absoluteUrl, DEFAULT_SOCIAL_IMAGE, SITE_NAME } from '../lib/site';
+import NewsletterSignupCard from '../components/NewsletterSignupCard';
 
 export default function BlogPostPage() {
   const { slug } = useParams();
@@ -90,6 +91,7 @@ export default function BlogPostPage() {
         )}
 
         <MarkdownRenderer content={post.content} />
+        <NewsletterSignupCard />
       </div>
     </article>
   );

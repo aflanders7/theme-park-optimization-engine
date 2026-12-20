@@ -3,6 +3,7 @@ import { BookOpen, CalendarDays } from 'lucide-react';
 import SEO from '../components/SEO';
 import { blogPosts, formatPostDate } from '../lib/blog';
 import { absoluteUrl, DEFAULT_SOCIAL_IMAGE, SITE_NAME } from '../lib/site';
+import NewsletterSignupCard from '../components/NewsletterSignupCard';
 
 export default function BlogIndexPage() {
   const breadcrumbJsonLd = {
@@ -37,6 +38,8 @@ export default function BlogIndexPage() {
             Practical guides for choosing your park days, managing crowds, and getting more out of your Disney World trip.
           </p>
         </header>
+
+        <NewsletterSignupCard />
 
         <div className="grid gap-6 md:grid-cols-2">
           {blogPosts.map((post) => (

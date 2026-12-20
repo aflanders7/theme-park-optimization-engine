@@ -3,6 +3,7 @@ import { ChevronLeft, ChevronRight, ChevronDown, RefreshCw } from 'lucide-react'
 import { useCrowdCalendar } from '../hooks/useCrowdCalendar';
 import type { CrowdCalendarDay, ParkCrowdLevels } from '../lib/api';
 import { CROWD_BAND_STYLES, getCrowdBand, PARKS } from '../lib/crowdLevels';
+import NewsletterSignupCard from '../components/NewsletterSignupCard';
 
 const MONTH_NAMES = [
   'January', 'February', 'March', 'April', 'May', 'June',
@@ -277,6 +278,8 @@ export default function CrowdCalendarPage() {
 
   return (
     <div className="bg-[#f8f6f3] px-4 py-8">
+      <NewsletterSignupCard />
+
       <div className="mx-auto max-w-6xl">
         {/* Header */}
         <div className="mb-8 text-center">

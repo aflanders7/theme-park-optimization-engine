@@ -7,6 +7,8 @@ class Settings(BaseSettings):
     database_url: str
     secret_key: str
     debug: bool = False
+    BREVO_API_KEY: str
+    BREVO_LIST_ID: int
     
     class Config:
         env_file = ".env" if os.path.exists(".env") else None

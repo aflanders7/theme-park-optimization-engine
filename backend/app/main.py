@@ -2,7 +2,7 @@
 from fastapi import FastAPI
 from fastapi.staticfiles import StaticFiles
 from app.database import engine, Base
-from app.api import hotel_search, park_recommendations, crowd_calendar
+from app.api import hotel_search, park_recommendations, crowd_calendar, newsletter
 from app.core.app import app  # your existing FastAPI instance
 import os
 from fastapi.middleware.cors import CORSMiddleware
@@ -14,6 +14,7 @@ Base.metadata.create_all(bind=engine)
 app.include_router(hotel_search.router)
 app.include_router(park_recommendations.router)
 app.include_router(crowd_calendar.router)
+app.include_router(newsletter.router)
 
 # Keep your API root for info
 @app.get("/api")
